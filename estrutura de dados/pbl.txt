@@ -1,0 +1,75 @@
+#include <iostream>
+
+class Jogador {
+    private:
+        char peca;
+        int x;
+        int y;
+        
+    public:
+        Jogador(char peca, int x, int y) {
+            this -> peca = peca
+            this -> x = x
+            this -> y = y
+        }
+        
+        void setPeca(char peca) {
+            this -> peca = peca
+        }
+        char getPeca() {
+            return peca
+        }
+        
+        void setX(int x) {
+            this -> x = x
+        }
+        int getX() {
+            return x
+        }
+        
+        void setY(int y) {
+            this -> y = y
+        }
+        int gety() {
+            return y
+        }
+}
+
+class GerarTabuleiro {
+    
+}
+
+class Game {
+    private:
+        Jogador jogador1;
+        Jogador jogador2;
+        GerarTabuleiro tabuleiro;
+    
+    public:
+        Game(Jogador jogador1, Jogador jogador2, GerarTabuleiro tabuleiro) {
+            this -> jogador1 = jogador1;
+            this -> jogador2 = jogador2;
+            this -> tabuleiro = tabuleiro;
+        }
+        
+        void setJogador1(Jogador jogador1) {
+            this -> jogador1;
+        }
+        Jogador getJogador1(Jogador jogador1) {
+            return jogador1;
+        }
+        
+        void setJogador2(Jogador jogador2) {
+            this -> jogador2;
+        }
+        Jogador getJogador2(Jogador jogador2) {
+            return jogador2;
+        }
+        
+        void setTabuleiro(GerarTabuleiro tabuleiro) {
+            this -> tabuleiro;
+        }
+        GerarTabuleiroTabuleiro getTabuleiro() {
+            return tabuleiro;
+        }
+}

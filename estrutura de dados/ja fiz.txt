@@ -1,0 +1,14 @@
+/*vetor, fila
+
+valta colocar algumas coisas em ingles e refatorar o vetor
+
+fila refatorar e deixar em generico as funcoes
+
+listas em andamento...
+
+pilha tem que terminha hoje e listas tambem
+
+amanha comecar arvores ja com o esquema correto de arquivos e void fazer pelo menis a de busca*/
+
+e depois ja ir para grafos e subir o repositorio e fora que tem que fazer os readme tambem so isso
+
